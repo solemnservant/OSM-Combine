@@ -1,8 +1,5 @@
-# Sample GitLab Project
+# OSM Combine tool
 
-This sample project shows how a project in GitLab looks for demonstration purposes. It contains issues, merge requests and Markdown files in many branches,
-named and filled with lorem ipsum.
+This tool is used to combine OSM features such as lakes and reservoirs into a single file (geoJSON). The combined file will be used during the hydro flatten production process. 
 
-You can look around to get an idea how to structure your project and, when done, you can safely delete this project.
 
-[Learn more about creating GitLab projects.](https://docs.gitlab.com/ee/gitlab-basics/create-project.html)
